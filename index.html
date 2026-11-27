@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>SMMS | School Management Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="SMMS home" data-route="dashboard">
+        <span class="brand-mark">S</span>
+        <span><strong>SMMS</strong><small>School management</small></span>
+      </a>
+      <div class="school-switch"><span class="school-icon">▦</span><span><b>Green Valley School</b><small>Single campus</small></span></div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span>
+        Local demo mode
+        <small>Internet not required on campus</small>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumbs">Green Valley School <span>/</span> <b id="page-breadcrumb">Dashboard</b></div>
+        <div class="top-actions">
+          <label class="portal-picker">View as
+            <select id="portal-select" aria-label="Preview portal"></select>
+          </label>
+          <button class="icon-button" id="backup-button" title="Export backup" aria-label="Export backup">⇩</button>
+          <span class="avatar" id="user-avatar">AD</span>
+          <span class="user-label" id="user-label">School Admin<small>Administrator</small></span>
+        </div>
+      </header>
+      <section id="page" class="page" tabindex="-1"></section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal" class="modal"></dialog>
+</body>
+</html>
